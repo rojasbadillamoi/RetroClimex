@@ -3,7 +3,7 @@
 
 APP_NAME    = "RetroClimex"
 APP_VERSION = "2.0.0"
-APP_AUTHOR  = "Moisés E. Rojas Badilla"
+APP_AUTHOR  = "Moisés E. Rojas-Badilla"
 APP_EMAIL   = "moisese.rojasbadilla@gmail.com"
 
 MESES_ABREV = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic']
