@@ -83,4 +83,6 @@ La reconstrucción por análogos se portó desde
 
 ## Cómo citar
 
-Pendiente. Si se publica en Zenodo, agregar `CITATION.cff` con el DOI.
+Los metadatos de cita están en [`CITATION.cff`](CITATION.cff); GitHub los
+ofrece en formato APA y BibTeX con el botón *Cite this repository*. Cada versión
+publicada se archiva en Zenodo con su propio DOI.

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Si usa este programa en un trabajo publicado, cítelo con los metadatos de este archivo."
+type: software
+title: "RetroClimex"
+abstract: >-
+  Programa de escritorio (PyQt6) para análisis de respuesta climática de
+  cronologías de anillos de árboles y reconstrucción dendroclimática, con la
+  batería de verificación estándar: RE, CE, prueba de signos, producto de
+  medias, verificación por mitades y leave-one-out, error estándar de
+  predicción año por año y marcado de extrapolaciones. Reproduce geosa11.m del
+  Tree-Ring Toolbox de Meko a precisión de punto flotante.
+authors:
+  - family-names: "Rojas Badilla"
+    given-names: "Moisés"
+version: "2.0.0"
+date-released: "2026-12-17"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/rojasbadillamoi/RetroClimex"
+keywords:
+  - dendrocronología
+  - dendroclimatología
+  - reconstrucción climática
+  - anillos de árboles
+  - paleoclima
+  - tree rings
+  - dendroclimatology
+  - climate reconstruction
