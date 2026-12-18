@@ -1,0 +1,37 @@
+# entorno virtual
+respo_env/
+venv/
+.venv/
+
+# cachés de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# datos y resultados: pesan y no son del programa
+Datos Crono_Clima/
+Reco_TMax/
+*.xlsx
+*.xls
+*.mat
+*.npz
+!tests/datos/*.npz
+
+# figuras y temporales
+*.png
+*.pdf
+*.tmp
+resp.tmp
+
+# editores y sistema
+.vscode/
+.idea/
+.DS_Store
+*~
+
+# configuración local de Claude Code
+.claude/
+
+# legado del nombre anterior (DendroRespo); no forman parte del programa
+DendroRespo_Prototipo.html
+requirements_old.txt
