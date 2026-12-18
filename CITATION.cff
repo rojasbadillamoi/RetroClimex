@@ -10,7 +10,7 @@ abstract: >-
   predicción año por año y marcado de extrapolaciones. Reproduce geosa11.m del
   Tree-Ring Toolbox de Meko a precisión de punto flotante.
 authors:
-  - family-names: "Rojas Badilla"
+  - family-names: "Rojas-Badilla"
     given-names: "Moisés"
     orcid: "https://orcid.org/0000-0002-1101-2280"
 version: "2.0.0"

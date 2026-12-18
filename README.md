@@ -73,7 +73,7 @@ del entorno de desarrollo.
 
 ## Licencia
 
-Copyright (C) 2026 Moisés Rojas Badilla.
+Copyright (C) 2026 Moisés Rojas-Badilla.
 
 RetroClimex es software libre: puede redistribuirse y modificarse bajo los
 términos de la [GNU General Public License](LICENSE), versión 3 o (a elección)

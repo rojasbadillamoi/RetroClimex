@@ -8,7 +8,7 @@ Punto de entrada de la aplicación.
 Uso:
     respo_env/bin/python main_respo.py
 
-Copyright (C) 2026 Moisés Rojas Badilla
+Copyright (C) 2026 Moisés Rojas-Badilla
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
