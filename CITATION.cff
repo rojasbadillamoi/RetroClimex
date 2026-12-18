@@ -12,6 +12,7 @@ abstract: >-
 authors:
   - family-names: "Rojas Badilla"
     given-names: "Moisés"
+    orcid: "https://orcid.org/0000-0002-1101-2280"
 version: "2.0.0"
 date-released: "2026-12-17"
 license: GPL-3.0-or-later
