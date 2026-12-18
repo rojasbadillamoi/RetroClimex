@@ -1,5 +1,7 @@
 # RetroClimex
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25366001.svg)](https://doi.org/10.5281/zenodo.25366001)
+
 Programa de escritorio (PyQt6) para reconstrucción dendroclimática: análisis de
 respuesta climática de cronologías de anillos de árboles y reconstrucción de
 variables climáticas a partir de ellas, con la batería de verificación que se
@@ -84,5 +86,13 @@ La reconstrucción por análogos se portó desde
 ## Cómo citar
 
 Los metadatos de cita están en [`CITATION.cff`](CITATION.cff); GitHub los
-ofrece en formato APA y BibTeX con el botón *Cite this repository*. Cada versión
-publicada se archiva en Zenodo con su propio DOI.
+ofrece en formato APA y BibTeX con el botón *Cite this repository*.
+
+Cada versión publicada se archiva en Zenodo con su propio DOI:
+
+- **Todas las versiones** (resuelve a la más reciente):
+  [10.5281/zenodo.25366001](https://doi.org/10.5281/zenodo.25366001)
+- **Versión 2.0.0:**
+  [10.5281/zenodo.25366002](https://doi.org/10.5281/zenodo.25366002)
+
+Para que un resultado sea reproducible, cite el DOI de la versión que usó.

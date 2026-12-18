@@ -14,6 +14,8 @@ authors:
     given-names: "Moisés"
     orcid: "https://orcid.org/0000-0002-1101-2280"
 version: "2.0.0"
+# DOI de concepto: resuelve siempre a la última versión archivada en Zenodo
+doi: 10.5281/zenodo.25366001
 date-released: "2026-12-17"
 license: GPL-3.0-or-later
 repository-code: "https://github.com/rojasbadillamoi/RetroClimex"
